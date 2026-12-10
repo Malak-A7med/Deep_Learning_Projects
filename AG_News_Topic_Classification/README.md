@@ -189,8 +189,7 @@ AG-News-Topic-Classification/
 ├── AG_News_Topic_Classification.ipynb   # Experiments, training and evaluation
 ├── app.py                             # Streamlit application
 ├── README.md                          # Project documentation
-└── assets/
-    └── screenshots/
+└── screenshots/
         ├── classification.png
         ├── insights.png
         └── solution.png
