@@ -38,7 +38,7 @@ The best-performing model, **TF-IDF + Linear SVM**, is used in an interactive St
 Enter an English headline or a short news article, classify it with the trained model, and inspect the predicted topic, decision scores, or preprocessed text. The application also provides a built-in example and a clear button.
 
 <p align="center">
-  <img src="assets/screenshots/classification.png" alt="Streamlit classifier with news input, Business prediction, and SVM decision scores" width="100%" />
+  <img src="screenshots/classification.png" alt="Streamlit classifier with news input, Business prediction, and SVM decision scores" width="100%" />
 </p>
 
 > Decision scores are Linear SVM margins, not calibrated probabilities or confidence percentages.
@@ -48,7 +48,7 @@ Enter an English headline or a short news article, classify it with the trained 
 Explore the Task 3 vs Task 4 accuracy comparison, confusion matrix, class distribution, article-length distribution, and the most frequent unigrams and bigrams. The screenshot below shows the confusion matrix and two dataset visualizations.
 
 <p align="center">
-  <img src="assets/screenshots/insights.png" alt="Insights page showing confusion matrix, class balance, and words per article" width="100%" />
+  <img src="screenshots/insights.png" alt="Insights page showing confusion matrix, class balance, and words per article" width="100%" />
 </p>
 
 ### 03 — Our Solution
@@ -56,7 +56,7 @@ Explore the Task 3 vs Task 4 accuracy comparison, confusion matrix, class distri
 An overview of the training dataset, best reported accuracy, and the five stages of the NLP workflow.
 
 <p align="center">
-  <img src="assets/screenshots/solution.png" alt="Our solution page showing project metrics and five pipeline stages" width="100%" />
+  <img src="screenshots/solution.png" alt="Our solution page showing project metrics and five pipeline stages" width="100%" />
 </p>
 
 ## Dataset
